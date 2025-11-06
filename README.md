@@ -1,10 +1,19 @@
-💼 Customer Segmentation UI Design
+# 💼 Welcome to UI DESIGN!
 
-🌐 Example Website:
+🌐 **Example Website:**  
+https://card-project-43y6.vercel.app/
+
+---
+
+<img width="1919" height="952" alt="Screenshot 2025-11-06 182000" src="https://github.com/user-attachments/assets/a78afd10-356e-4cca-87c9-9f9edf45e476" />
+<img width="1894" height="948" alt="image" src="https://github.com/user-attachments/assets/a217a758-6a77-4b3e-a07c-c2680b578044" />
 
 
-<img width="1895" height="924" alt="Customer Segmentation UI" src="https://github.com/user-attachments/assets/your-image-id" />
-🚀 Project Overview
+
+
+---
+
+## 🚀 Project Overview
 
 This is a clean and modern Customer Segmentation UI Design built using HTML, CSS, Tailwind CSS, and ReactJS.
 It visually represents customer groups — Satisfied, Underserved, and Underbanked — in a professional, fintech-inspired layout.
@@ -21,28 +30,32 @@ Each card displays:
 
 Built with React components and props for clean, reusable, and dynamic UI rendering.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Lucide-React](https://img.shields.io/badge/Lucide%20React-000000?style=for-the-badge&logo=lucide&logoColor=white)
 
+---
 
+## 💻 Responsive Design  
+Fully responsive — works on all screen sizes (desktop, tablet, and mobile).
 
+---
 
-
-
-
-
-
-
-🎯 Key Features
+## 🎯 Key Features
 
 ✅ Clean and modern fintech-style UI
 ✅ Built with React components & props
 ✅ Hover animations and transitions for interactivity
+✅ Responsive grid layout
 ✅ Minimal and reusable Tailwind classes
+---
 
-📚 What I Learned
-
-Through this project, I practiced:
+## 📚 What I Learned
+hrough this project, I practiced:
 
 Creating and reusing React components
 
@@ -54,7 +67,11 @@ Structuring a UI layout for readability and modern aesthetics
 
 This project helped me strengthen my understanding of React fundamentals and UI design principles.
 
-📦 Setup Instructions
+---
+
+## 📦 Setup Instructions
+
+```bash
 # Clone the repository
 git clone https://github.com/<your-username>/<repo-name>.git
 
@@ -64,5 +81,6 @@ cd <repo-name>
 # Install dependencies
 npm install
 
-# Run the development server
+# Start the development server
 npm run dev
+
