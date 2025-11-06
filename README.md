@@ -1,16 +1,68 @@
-# React + Vite
+💼 Customer Segmentation UI Design
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌐 Example Website:
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="1895" height="924" alt="Customer Segmentation UI" src="https://github.com/user-attachments/assets/your-image-id" />
+🚀 Project Overview
 
-## React Compiler
+This is a clean and modern Customer Segmentation UI Design built using HTML, CSS, Tailwind CSS, and ReactJS.
+It visually represents customer groups — Satisfied, Underserved, and Underbanked — in a professional, fintech-inspired layout.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Each card displays:
 
-## Expanding the ESLint configuration
+🧩 Segment number
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🖼️ Image background with overlay text
+
+💬 Segment description
+
+🔘 Category button (e.g., Satisfied, Underserved, Underbanked)
+
+Built with React components and props for clean, reusable, and dynamic UI rendering.
+
+🛠️ Tech Stack
+
+
+
+
+
+
+
+
+
+
+
+🎯 Key Features
+
+✅ Clean and modern fintech-style UI
+✅ Built with React components & props
+✅ Hover animations and transitions for interactivity
+✅ Minimal and reusable Tailwind classes
+
+📚 What I Learned
+
+Through this project, I practiced:
+
+Creating and reusing React components
+
+Passing and managing props
+
+Using Tailwind CSS for styling and responsiveness
+
+Structuring a UI layout for readability and modern aesthetics
+
+This project helped me strengthen my understanding of React fundamentals and UI design principles.
+
+📦 Setup Instructions
+# Clone the repository
+git clone https://github.com/<your-username>/<repo-name>.git
+
+# Navigate into the project
+cd <repo-name>
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
